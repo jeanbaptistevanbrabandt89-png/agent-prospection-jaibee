@@ -1,0 +1,35 @@
+plombier
+électricien
+menuisier
+peintre en bâtiment
+maçon
+carreleur
+paysagiste
+serrurier
+boulangerie
+caviste
+fleuriste
+boutique de vêtements
+épicerie fine
+restaurant
+bar à vin
+traiteur
+coiffeur
+institut de beauté
+barbier
+ostéopathe
+kinésithérapeute
+coach sportif
+salle de yoga
+avocat
+architecte
+agence immobilière
+photographe
+location de bateaux
+école de voile
+garage automobile
+auto-école
+association sportive
+association culturelle
+artisan d'art
+bijoutier
