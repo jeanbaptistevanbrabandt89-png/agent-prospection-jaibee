@@ -51,7 +51,7 @@ Base Airtable : `appDvshMKDf99b8Tp`
   - Sinon, URL Facebook ou Instagram de l'établissement.
   - Rien trouvé ? Canal conseillé = Téléphone.
 - **Premier message** : skill `prospection-accroche:prospection-accroche`.
-  - Email : objet de 3 à 5 mots, sans majuscules partout. Corps de 60 à 90 mots.
+  - Email : objet de 3 à 5 mots, sans majuscules partout. Corps de 60 à 90 mots. Le brouillon commence toujours par `Objet : ...` sur la première ligne, puis une ligne vide (le champ « Lien envoi email » en a besoin). Expéditeur : jaibeecreation@eclipso.eu.
     - Signature : « Jean-Baptiste, Jaibee Creation Labs, jaibeecreationlabs.fr ».
     - Dernière ligne : « Si ce n'est pas le sujet pour vous, dites-le-moi et je ne vous écrirai plus. »
   - DM : 2 à 4 phrases, sans lien dans le premier message. Utilise le skill `envoi-dm` (`.claude/skills/envoi-dm/`).

@@ -15,6 +15,13 @@ description: Rédige et prépare des DM personnalisés (prospection ou tunnel co
 1. Variante courte (accroche directe)
 2. Variante réponse à commentaire (avec rappel du mot-clé), seulement si la personne a commenté
 3. Payload JSON optionnel (`recipient_handle`, `platform`, `message`) pour l'étape d'envoi.
+   - `platform` : `instagram`, `linkedin` ou `email`.
+   - Pour `email`, ajoute `from` (toujours `jaibeecreation@eclipso.eu`) et `subject`, et `recipient_handle` est l'adresse email.
+
+# Canaux
+- **Instagram** : DM depuis le compte Jaibee. Lien du profil dans le champ « Instagram ».
+- **LinkedIn** : message ou demande de connexion avec note (300 caractères max). Lien du profil dans « LinkedIn ».
+- **Email** : expéditeur jaibeecreation@eclipso.eu. Le « Brouillon email » commence toujours par la ligne `Objet : ...`, puis une ligne vide, puis le texte. Le champ Airtable « Lien envoi email » s'en sert pour ouvrir le message tout prêt.
 
 # Où ranger le résultat
 - Variante courte -> champ Airtable « Brouillon DM ».
