@@ -21,6 +21,8 @@ Mis à jour le : 2026-12-17
 ## Preuves vérifiables
 - Portfolio en ligne sur jaibeecreationlabs.fr
 - Basé dans le 06, peut se déplacer
+- Référence à citer : bluediamondinktattoo.fr, site d'un tatoueur basé à Antibes (fine line, blackwork, soirées tattoo flash pour bars et clubs à Cannes et Nice). Bon exemple pour les artisans, les indépendants et les métiers d'image.
+- Applications réalisées : VSP Go et Copilot PL. Usage et public : À COMPLÉTER (ne pas les citer tant que ce n'est pas rempli)
 - Années d'expérience, clients nommables : À COMPLÉTER
 
 ## Ton
