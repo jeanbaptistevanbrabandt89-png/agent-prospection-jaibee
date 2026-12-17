@@ -54,7 +54,7 @@ Base Airtable : `appDvshMKDf99b8Tp`
   - Email : objet de 3 à 5 mots, sans majuscules partout. Corps de 60 à 90 mots.
     - Signature : « Jean-Baptiste, Jaibee Creation Labs, jaibeecreationlabs.fr ».
     - Dernière ligne : « Si ce n'est pas le sujet pour vous, dites-le-moi et je ne vous écrirai plus. »
-  - DM : 2 à 4 phrases, sans lien dans le premier message.
+  - DM : 2 à 4 phrases, sans lien dans le premier message. Utilise le skill `envoi-dm` (`.claude/skills/envoi-dm/`).
 - **Relecture** : passe chaque texte par le skill `final-review` (copie locale dans `.claude/skills/final-review/`, ou `slop-stopper:final-review` si le plugin est installé) avant de l'enregistrer. Lance aussi `python3 .claude/skills/final-review/scripts/scan.py <fichier> --channel email` (ou `instagram`) sur chaque brouillon et corrige chaque alerte.
 - **Fiche** : statut « À valider », « Ajouté le » = aujourd'hui.
 
