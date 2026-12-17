@@ -10,7 +10,7 @@ Rien n'est envoyé automatiquement : tu relis et tu envoies.
 
 - `contexte-prospection.md` : ton offre, ta cible, ton ton. À tenir à jour.
 - `metiers.txt` : la rotation des métiers ciblés.
-- `scripts/places.py` : recherche Google Places.
-- `scripts/site_check.py` : diagnostic du site existant (PageSpeed mobile).
+- `scripts/entreprises.py` : recherche dans l'annuaire officiel des entreprises (gratuit, sans clé).
+- `scripts/site_check.py` : diagnostic du site existant (HTTPS, mobile, © ancien) et emails/réseaux affichés.
 
 Le suivi est dans la base Airtable « Prospection 06 ».

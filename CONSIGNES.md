@@ -31,14 +31,20 @@ Base Airtable : `appDvshMKDf99b8Tp`
 - **Rotation**
   - Ville du jour : lundi Cannes, mardi Antibes / Juan-les-Pins, mercredi Nice, jeudi Grasse / Mandelieu, vendredi Cagnes / Saint-Laurent / Villeneuve-Loubet, samedi Vallauris / Biot / Valbonne.
   - Métiers : 2 à 3 par jour, pris dans `metiers.txt`. Reprends après le dernier utilisé (voir le dernier rapport).
-- **Recherche** : `python3 scripts/places.py "<métier>" "<ville>"`
-- **Dédoublonnage** : ignore tout `place_id` déjà présent dans Airtable (champ « Google Place ID »). Ignore aussi un nom identique dans la même ville.
-- **Signal d'achat** (skill `prospection-signaux-achat:prospection-signaux-achat`). Garde uniquement les prospects avec un signal **vérifiable** :
-  - pas de site web sur la fiche Google → offre « Site vitrine » ;
-  - un site existe → `python3 scripts/site_check.py <url>`. Retiens seulement les constats renvoyés (pas HTTPS, pas adapté mobile, lent) → offre « Refonte » ;
-  - avis Google qui parlent de commander, réserver, horaires introuvables → offre « Boutique » ou « Site complexe » selon le cas ;
-  - peu d'avis et fiche récente → activité qui démarre.
-  - Le signal s'écrit en une phrase factuelle dans « Signal ». La source (fiche Google ou URL PageSpeed) va dans « Source du signal ».
+- **Recherche** : `python3 scripts/entreprises.py "<métier>" <ville>`. Il s'agit de l'annuaire officiel des entreprises, gratuit. Les entreprises qui refusent la prospection commerciale y sont déjà écartées. Clés de ville : cannes, antibes, nice, grasse, mandelieu, cagnes, saint-laurent, villeneuve-loubet, vallauris, biot, valbonne. Si les résultats ne suffisent pas, utilise `--page 2`.
+- **Tri** :
+  - écarte les sociétés holding, les SCI et les sièges sans activité locale ;
+  - écarte les noms qui évoquent une agence web ou une agence de communication ;
+  - privilégie les entreprises créées il y a moins de 3 ans, ainsi que les commerces et les artisans qui reçoivent du public.
+- **Dédoublonnage** : ignore tout SIREN déjà présent dans Airtable (champ « SIREN »).
+- **Présence en ligne** : fais une recherche web (WebSearch) sur « <nom> <ville> » pour trouver le site, la fiche Google, la page Facebook ou Instagram, et le profil LinkedIn du dirigeant.
+- **Signal d'achat** (skill `prospection-signaux-achat:prospection-signaux-achat`). Garde uniquement un signal **vérifiable** :
+  - aucun site trouvé, alors que l'entreprise a une page Facebook ou Instagram, ou une fiche Google → offre « Site vitrine ». Formule-le comme une question, pas comme une certitude (« je n'ai pas trouvé votre site, vous en avez un ? ») ;
+  - un site existe → `python3 scripts/site_check.py <url>`. Retiens seulement les constats renvoyés (pas HTTPS, pas adapté mobile, © ancien, créateur gratuit, lent) → offre « Refonte ». Le script renvoie aussi les emails et les réseaux trouvés sur la page ;
+  - l'entreprise vend sur Instagram ou Facebook sans boutique en ligne → offre « Boutique en ligne » ;
+  - l'entreprise a été créée il y a moins de 12 mois (date de l'annuaire) → activité qui démarre.
+  - Le signal s'écrit en une phrase factuelle dans « Signal ». La source (URL de la fiche annuaire, de la page ou du site) va dans « Source du signal ».
+- **Aucun signal vérifiable** : passe au suivant.
 - **Coordonnées**
   - Email pro, uniquement s'il est trouvé publiquement (site, fiche, page Facebook). Jamais deviné.
   - LinkedIn du gérant : utilise le skill `prospection-recherche-linkedin:prospection-recherche-linkedin` pour écrire la requête. Note l'URL seulement si elle est trouvée et sûre.

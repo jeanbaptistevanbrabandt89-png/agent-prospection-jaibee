@@ -1,35 +1,28 @@
-plombier
-électricien
-menuisier
-peintre en bâtiment
-maçon
-carreleur
-paysagiste
-serrurier
-boulangerie
-caviste
-fleuriste
-boutique de vêtements
-épicerie fine
-restaurant
-bar à vin
-traiteur
-coiffeur
-institut de beauté
-barbier
-ostéopathe
-kinésithérapeute
-coach sportif
-salle de yoga
-avocat
-architecte
-agence immobilière
-photographe
-location de bateaux
-école de voile
-garage automobile
-auto-école
-association sportive
-association culturelle
-artisan d'art
-bijoutier
+# métier | codes NAF (virgules) ou q:mots-clés. L'agent suit cet ordre en rotation.
+plombier | 43.22A
+électricien | 43.21A
+menuisier | 43.32A
+peintre | 43.34Z
+maçon | 43.99C
+carreleur | 43.33Z
+paysagiste | 81.30Z
+boulangerie | 10.71C,10.71D
+caviste | 47.25Z
+fleuriste | 47.76Z
+boutique vêtements | 47.71Z
+épicerie fine | 47.29Z
+restaurant | 56.10A
+traiteur | 56.21Z
+coiffeur | 96.02A
+institut de beauté | 96.02B
+praticien bien-être | 96.04Z
+coach sportif | 93.13Z,85.51Z
+ostéopathe kiné | 86.90E
+architecte | 71.11Z
+photographe | 74.20Z
+location bateaux | 77.21Z,77.34Z
+garage | 45.20A
+auto-école | 85.53Z
+artisan d'art | 32.12Z,23.41Z
+association sport | 93.12Z
+association culture | 90.01Z,94.99Z
