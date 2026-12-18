@@ -37,7 +37,19 @@ Base Airtable : `appDvshMKDf99b8Tp`
   - écarte les noms qui évoquent une agence web ou une agence de communication ;
   - privilégie les entreprises créées il y a moins de 3 ans, ainsi que les commerces et les artisans qui reçoivent du public.
 - **Dédoublonnage** : ignore tout SIREN déjà présent dans Airtable (champ « SIREN »).
-- **Présence en ligne** : fais une recherche web (WebSearch) sur « <nom> <ville> » pour trouver le site, la fiche Google, la page Facebook ou Instagram, et le profil LinkedIn du dirigeant.
+- **Présence en ligne : vérification stricte.** Une fiche « sans site » qui en a un est une fiche perdue. Le nom de l'annuaire est souvent différent du nom connu des clients : cherche l'entreprise, pas seulement le nom.
+  - Avant de conclure « aucun site », fais au minimum ces recherches (WebSearch) :
+    1. « <nom> <ville> » ;
+    2. « <raison_sociale> <ville> », si elle diffère du nom ;
+    3. « <dirigeant> <métier> <ville> » ;
+    4. « <métier> <rue de l'adresse> <ville> », pour trouver une enseigne différente ;
+    5. le nom sans forme juridique (SARL, SAS, EURL...), sans accents, collé en un mot, avec « et » à la place de « & » ;
+    6. le numéro de téléphone, dès que tu l'as trouvé quelque part.
+  - Ouvre les fiches trouvées (Google, Pages Jaunes, Facebook « À propos », bio Instagram, annuaires du métier) : le lien du site y figure souvent.
+  - Même entreprise sous un autre nom : si l'adresse, le téléphone ou le dirigeant concordent, c'est elle. Son site compte.
+  - Un doute sur un site trouvé (peut-être eux, peut-être pas) : pas d'offre « Site vitrine ». Vérifie, sinon écarte la fiche.
+  - Note dans « Notes » les requêtes faites, sur une ligne, pour que Jean-Baptiste voie ce qui a été vérifié.
+  - Cherche aussi le profil LinkedIn du dirigeant.
 - **Signal d'achat** (skill `prospection-signaux-achat:prospection-signaux-achat`). Garde uniquement un signal **vérifiable** :
   - aucun site trouvé, alors que l'entreprise a une page Facebook ou Instagram, ou une fiche Google → offre « Site vitrine ». Formule-le comme une question, pas comme une certitude (« je n'ai pas trouvé votre site, vous en avez un ? ») ;
   - un site existe → `python3 scripts/site_check.py <url>`. Retiens seulement les constats renvoyés (pas HTTPS, pas adapté mobile, © ancien, créateur gratuit, lent) → offre « Refonte ». Le script renvoie aussi les emails et les réseaux trouvés sur la page ;
@@ -46,7 +58,10 @@ Base Airtable : `appDvshMKDf99b8Tp`
   - Le signal s'écrit en une phrase factuelle dans « Signal ». La source (URL de la fiche annuaire, de la page ou du site) va dans « Source du signal ».
 - **Aucun signal vérifiable** : passe au suivant.
 - **Coordonnées**
-  - Email pro, uniquement s'il est trouvé publiquement (site, fiche, page Facebook). Jamais deviné.
+  - Email pro, uniquement s'il est trouvé publiquement. Jamais deviné. Cherche-le partout avant de passer à un autre canal :
+    - sur le site : page d'accueil, « Contact », « Mentions légales », pied de page ;
+    - Facebook « À propos », bio Instagram, Pages Jaunes, fiche Google, annuaires du métier ;
+    - WebSearch « <nom> <ville> email » et « <nom> <ville> contact ».
   - LinkedIn du gérant : utilise le skill `prospection-recherche-linkedin:prospection-recherche-linkedin` pour écrire la requête. Note l'URL seulement si elle est trouvée et sûre.
   - Sinon, URL Facebook ou Instagram de l'établissement.
   - Rien trouvé ? Canal conseillé = Téléphone.
@@ -61,6 +76,7 @@ Base Airtable : `appDvshMKDf99b8Tp`
 ### 4. Rapport du jour
 Crée une ligne dans Rapports avec les compteurs et un « Résumé » de 10 lignes maximum, en langage simple :
 - combien de prospects ajoutés, et les 3 plus prometteurs (une phrase chacun) ;
+- combien d'entreprises écartées parce qu'un site a été trouvé ;
 - les réponses reçues et ce que tu proposes de répondre ;
 - les relances à envoyer ;
 - les blocages éventuels (clé expirée, quota, etc.) ;
