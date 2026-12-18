@@ -27,6 +27,13 @@ Base Airtable : `appDvshMKDf99b8Tp`
 - Ajoute « RELANCE n°X » au début des Notes.
 - Ne change pas le statut. Jean-Baptiste mettra les dates à jour après l'envoi.
 
+### 2 bis. Fiches à repasser en refonte
+- Cherche les fiches dont « Notes » commence par « REFONTE À PRÉPARER ».
+- Lance `python3 scripts/site_check.py <Site actuel>`. Récupère aussi les emails et réseaux trouvés.
+- Au moins un constat → écris le signal (une phrase factuelle) et de nouveaux brouillons (email, DM, SMS si portable) qui parlent du site existant, jamais « je n'ai pas trouvé votre site ».
+- Aucun constat → statut « Pas intéressé », note « site correct, rien à proposer ».
+- Remplace « REFONTE À PRÉPARER » par « REFONTE PRÉPARÉE le <date> » dans les Notes.
+
 ### 3. Nouveaux prospects : 10 par jour, pas plus
 - **Rotation**
   - Ville du jour : lundi Cannes, mardi Antibes / Juan-les-Pins, mercredi Nice, jeudi Grasse / Mandelieu, vendredi Cagnes / Saint-Laurent / Villeneuve-Loubet, samedi Vallauris / Biot / Valbonne.
