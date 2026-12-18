@@ -64,6 +64,7 @@ Base Airtable : `appDvshMKDf99b8Tp`
     - WebSearch « <nom> <ville> email » et « <nom> <ville> contact ».
   - LinkedIn du gérant : utilise le skill `prospection-recherche-linkedin:prospection-recherche-linkedin` pour écrire la requête. Note l'URL seulement si elle est trouvée et sûre.
   - Sinon, URL Facebook ou Instagram de l'établissement.
+  - Portable trouvé mais ni email ni réseau ? Canal conseillé = SMS.
   - Rien trouvé ? Canal conseillé = Téléphone.
 - **Premier message** : skill `prospection-accroche:prospection-accroche`.
   - Email : objet de 3 à 5 mots, sans majuscules partout. Corps de 60 à 90 mots. Le brouillon commence toujours par `Objet : ...` sur la première ligne, puis une ligne vide (le champ « Lien envoi email » en a besoin). Expéditeur : jaibeecreation@eclipso.eu.
