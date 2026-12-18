@@ -23,7 +23,7 @@ Base Airtable : `appDvshMKDf99b8Tp`
 ### 2. Relances
 - Cherche les fiches « Envoyé » dont « Relance prévue » est aujourd'hui ou avant, avec moins de 2 relances.
 - Écris une relance courte (2 à 3 phrases) avec un élément nouveau : une idée concrète pour leur site, ou un exemple tiré du portfolio. Jamais « je me permets de revenir vers vous ».
-- Mets le texte dans « Brouillon email » ou « Brouillon DM » selon le canal déjà utilisé.
+- Mets le texte dans « Brouillon email », « Brouillon DM » ou « Brouillon SMS » selon le canal déjà utilisé.
 - Ajoute « RELANCE n°X » au début des Notes.
 - Ne change pas le statut. Jean-Baptiste mettra les dates à jour après l'envoi.
 
@@ -70,7 +70,13 @@ Base Airtable : `appDvshMKDf99b8Tp`
     - Signature : « Jean-Baptiste, Jaibee Creation Labs, jaibeecreationlabs.fr ».
     - Dernière ligne : « Si ce n'est pas le sujet pour vous, dites-le-moi et je ne vous écrirai plus. »
   - DM : 2 à 4 phrases, sans lien dans le premier message. Utilise le skill `envoi-dm` (`.claude/skills/envoi-dm/`).
-- **Relecture** : passe chaque texte par le skill `final-review` (copie locale dans `.claude/skills/final-review/`, ou `slop-stopper:final-review` si le plugin est installé) avant de l'enregistrer. Lance aussi `python3 .claude/skills/final-review/scripts/scan.py <fichier> --channel email` (ou `instagram`) sur chaque brouillon et corrige chaque alerte.
+  - SMS : seulement si un numéro de **portable** (06, 07, +33 6, +33 7) a été trouvé publiquement (site, fiche Google, Pages Jaunes, page Facebook). Jamais un fixe, jamais deviné.
+    - Mets le numéro dans « Téléphone » et le texte dans « Brouillon SMS ». Le champ « Lien envoi SMS » se remplit tout seul.
+    - 2 à 3 phrases, 300 caractères au plus, sans lien.
+    - Commence par « Bonjour, Jean-Baptiste de Jaibee Creation Labs, créateur de sites dans le 06. » puis le détail vrai et une seule question.
+    - Dernière ligne : « Répondez STOP si ce n'est pas le sujet. »
+    - Le SMS s'ajoute aux autres brouillons, il ne les remplace pas.
+- **Relecture** : passe chaque texte par le skill `final-review` (copie locale dans `.claude/skills/final-review/`, ou `slop-stopper:final-review` si le plugin est installé) avant de l'enregistrer. Lance aussi `python3 .claude/skills/final-review/scripts/scan.py <fichier> --channel email` (`instagram` pour un DM, `x` pour un SMS) sur chaque brouillon et corrige chaque alerte.
 - **Fiche** : statut « À valider », « Ajouté le » = aujourd'hui.
 
 ### 4. Rapport du jour
