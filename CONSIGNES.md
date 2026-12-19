@@ -77,7 +77,8 @@ Base Airtable : `appDvshMKDf99b8Tp`
   - Portable trouvé mais ni email ni réseau ? Canal conseillé = SMS.
   - Rien trouvé ? Canal conseillé = Téléphone.
 - **Premier message** : skill `prospection-accroche:prospection-accroche`.
-  - Email : objet de 3 à 5 mots, sans majuscules partout. Corps de 60 à 90 mots. Le brouillon commence toujours par `Objet : ...` sur la première ligne, puis une ligne vide (le champ « Lien envoi email » en a besoin). Expéditeur : jaibeecreation@eclipso.eu.
+  - Email : écris **toujours** un brouillon email, même sans adresse trouvée. Jean-Baptiste colle l'adresse s'il la trouve lui-même (souvent sur Facebook, onglet « À propos »), et le « Lien envoi email » marche dès que le champ Email est rempli. Dans ce cas, laisse Email vide et ajoute dans Notes « Email à trouver : <où chercher> ».
+  - Format de l'email : objet de 3 à 5 mots, sans majuscules partout. Corps de 60 à 90 mots. Le brouillon commence toujours par `Objet : ...` sur la première ligne, puis une ligne vide (le champ « Lien envoi email » en a besoin). Expéditeur : jaibeecreation@eclipso.eu.
     - Après la question, la ligne : « Si ce n'est pas le sujet pour vous, dites-le-moi et je ne vous écrirai plus. »
     - Puis ce bas de page, à l'identique, sur tous les emails (premier message, relance, réponse) :
       ```
