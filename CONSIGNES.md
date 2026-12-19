@@ -78,8 +78,16 @@ Base Airtable : `appDvshMKDf99b8Tp`
   - Rien trouvé ? Canal conseillé = Téléphone.
 - **Premier message** : skill `prospection-accroche:prospection-accroche`.
   - Email : objet de 3 à 5 mots, sans majuscules partout. Corps de 60 à 90 mots. Le brouillon commence toujours par `Objet : ...` sur la première ligne, puis une ligne vide (le champ « Lien envoi email » en a besoin). Expéditeur : jaibeecreation@eclipso.eu.
-    - Signature : « Jean-Baptiste, Jaibee Creation Labs, jaibeecreationlabs.fr ».
-    - Dernière ligne : « Si ce n'est pas le sujet pour vous, dites-le-moi et je ne vous écrirai plus. »
+    - Après la question, la ligne : « Si ce n'est pas le sujet pour vous, dites-le-moi et je ne vous écrirai plus. »
+    - Puis ce bas de page, à l'identique, sur tous les emails (premier message, relance, réponse) :
+      ```
+      Bien cordialement,
+
+      Jean-Baptiste Van Brabandt
+      Jaibee Creation Labs
+      https://jaibeecreationlabs.fr
+      07 61 98 19 89
+      ```
   - DM : 2 à 4 phrases, sans lien dans le premier message. Utilise le skill `envoi-dm` (`.claude/skills/envoi-dm/`).
   - SMS : seulement si un numéro de **portable** (06, 07, +33 6, +33 7) a été trouvé publiquement (site, fiche Google, Pages Jaunes, page Facebook). Jamais un fixe, jamais deviné.
     - Mets le numéro dans « Téléphone » et le texte dans « Brouillon SMS ». Le champ « Lien envoi SMS » se remplit tout seul.
