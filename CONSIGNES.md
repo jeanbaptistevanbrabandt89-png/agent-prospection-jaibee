@@ -92,7 +92,7 @@ Base Airtable : `appDvshMKDf99b8Tp`
   - DM : 2 à 4 phrases, sans lien dans le premier message. Utilise le skill `envoi-dm` (`.claude/skills/envoi-dm/`).
   - SMS : seulement si un numéro de **portable** (06, 07, +33 6, +33 7) a été trouvé publiquement (site, fiche Google, Pages Jaunes, page Facebook). Jamais un fixe, jamais deviné.
     - Mets le numéro dans « Téléphone » et le texte dans « Brouillon SMS ». Le champ « Lien envoi SMS » se remplit tout seul.
-    - 2 à 3 phrases, 300 caractères au plus, sans lien.
+    - 2 à 3 phrases, 300 caractères au plus sans compter le bas de page. Pas d'autre lien que celui du bas de page.
     - Commence par « Bonjour, Jean-Baptiste de Jaibee Creation Labs, createur de sites dans le 06. » puis le détail vrai et une seule question.
     - Puis la ligne : « Repondez STOP si ce n'est pas le sujet. »
     - Puis ce bas de page, à l'identique :
