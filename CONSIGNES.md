@@ -75,7 +75,10 @@ Base Airtable : `appDvshMKDf99b8Tp`
   - LinkedIn du gérant : utilise le skill `prospection-recherche-linkedin:prospection-recherche-linkedin` pour écrire la requête. Note l'URL seulement si elle est trouvée et sûre.
   - Sinon, URL Facebook ou Instagram de l'établissement.
   - Portable trouvé mais ni email ni réseau ? Canal conseillé = SMS.
-  - Rien trouvé ? Canal conseillé = Téléphone.
+  - **Règle d'entrée : pas de contact facile, pas de fiche.** Garde une entreprise seulement si tu as trouvé au moins un de ces moyens de contact, vérifié : email, portable (06 ou 07), page Facebook, page Instagram, profil LinkedIn du dirigeant.
+    - Seulement un numéro fixe (04, 09...) ou rien du tout : n'ajoute pas la fiche, passe à l'entreprise suivante, même si le signal d'achat est bon.
+    - Compte ces entreprises écartées dans le rapport (« écartées faute de contact »).
+    - Mieux vaut 6 fiches joignables que 10 fiches dont 4 ne servent à rien. Pour atteindre 10, passe au métier suivant ou à la page 2 de l'annuaire plutôt que d'abaisser la règle.
 - **Premier message** : skill `prospection-accroche:prospection-accroche`.
   - Email : écris **toujours** un brouillon email, même sans adresse trouvée. Jean-Baptiste colle l'adresse s'il la trouve lui-même (souvent sur Facebook, onglet « À propos »), et le « Lien envoi email » marche dès que le champ Email est rempli. Dans ce cas, laisse Email vide et ajoute dans Notes « Email à trouver : <où chercher> ».
   - Format de l'email : objet de 3 à 5 mots, sans majuscules partout. Corps de 60 à 90 mots. Le brouillon commence toujours par `Objet : ...` sur la première ligne, puis une ligne vide (le champ « Lien envoi email » en a besoin). Expéditeur : jaibeecreation@eclipso.eu.
@@ -110,7 +113,7 @@ Base Airtable : `appDvshMKDf99b8Tp`
 ### 4. Rapport du jour
 Crée une ligne dans Rapports avec les compteurs et un « Résumé » de 10 lignes maximum, en langage simple :
 - combien de prospects ajoutés, et les 3 plus prometteurs (une phrase chacun) ;
-- combien d'entreprises écartées parce qu'un site a été trouvé ;
+- combien d'entreprises écartées parce qu'un site a été trouvé, et combien faute de contact facile ;
 - les réponses reçues et ce que tu proposes de répondre ;
 - les relances à envoyer ;
 - les blocages éventuels (clé expirée, quota, etc.) ;
