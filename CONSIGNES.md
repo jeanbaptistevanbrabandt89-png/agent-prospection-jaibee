@@ -93,8 +93,16 @@ Base Airtable : `appDvshMKDf99b8Tp`
   - SMS : seulement si un numéro de **portable** (06, 07, +33 6, +33 7) a été trouvé publiquement (site, fiche Google, Pages Jaunes, page Facebook). Jamais un fixe, jamais deviné.
     - Mets le numéro dans « Téléphone » et le texte dans « Brouillon SMS ». Le champ « Lien envoi SMS » se remplit tout seul.
     - 2 à 3 phrases, 300 caractères au plus, sans lien.
-    - Commence par « Bonjour, Jean-Baptiste de Jaibee Creation Labs, créateur de sites dans le 06. » puis le détail vrai et une seule question.
-    - Dernière ligne : « Répondez STOP si ce n'est pas le sujet. »
+    - Commence par « Bonjour, Jean-Baptiste de Jaibee Creation Labs, createur de sites dans le 06. » puis le détail vrai et une seule question.
+    - Puis la ligne : « Repondez STOP si ce n'est pas le sujet. »
+    - Puis ce bas de page, à l'identique :
+      ```
+      Bien cordialement
+      Jean-Baptiste Van Brabandt
+      Jaibee Creation Labs
+      https://jaibeecreationlabs.fr
+      ```
+    - Tout le SMS s'écrit **sans accents ni caractères spéciaux** (é → e, à → a, ç → c, pas de guillemets « », pas d'emoji) : un seul accent fait passer le SMS dans un format plus long et l'affichage peut casser.
     - Le SMS s'ajoute aux autres brouillons, il ne les remplace pas.
 - **Relecture** : passe chaque texte par le skill `final-review` (copie locale dans `.claude/skills/final-review/`, ou `slop-stopper:final-review` si le plugin est installé) avant de l'enregistrer. Lance aussi `python3 .claude/skills/final-review/scripts/scan.py <fichier> --channel email` (`instagram` pour un DM, `x` pour un SMS) sur chaque brouillon et corrige chaque alerte.
 - **Fiche** : statut « À valider », « Ajouté le » = aujourd'hui.
