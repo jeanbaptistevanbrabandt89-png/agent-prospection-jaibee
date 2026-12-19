@@ -61,6 +61,10 @@ Base Airtable : `appDvshMKDf99b8Tp`
   - Note dans « Notes » les requêtes faites, sur une ligne, pour que Jean-Baptiste voie ce qui a été vérifié.
   - Cherche aussi le profil LinkedIn du dirigeant.
 - **Signal d'achat** (skill `prospection-signaux-achat:prospection-signaux-achat`). Garde uniquement un signal **vérifiable** :
+  - **présence uniquement sur des plateformes payantes** (Yoojo, StarOfService, AlloVoisins, Habitatpresto, Travaux.com, Quotatis, Planity, Treatwell, Click&Boat, TheFork...) → offre « Site vitrine ». Un profil sur ces plateformes n'est pas un site à eux : l'entreprise paie une commission ou un abonnement pour recevoir des clients. Bon signal : elle cherche déjà des clients en ligne.
+    - Cite la plateforme dans le signal et la source (URL du profil).
+    - Angle du message : des demandes qui arrivent directement chez eux, sans commission. Ne donne jamais de chiffre sur ce que la plateforme leur coûte : tu ne le connais pas.
+    - Ces plateformes cachent souvent le téléphone et l'email : la règle d'entrée (contact facile) s'applique quand même.
   - aucun site trouvé, alors que l'entreprise a une page Facebook ou Instagram, ou une fiche Google → offre « Site vitrine ». Formule-le comme une question, pas comme une certitude (« je n'ai pas trouvé votre site, vous en avez un ? ») ;
   - un site existe → `python3 scripts/site_check.py <url>`. Retiens seulement les constats renvoyés (pas HTTPS, pas adapté mobile, © ancien, créateur gratuit, lent) → offre « Refonte ». Le script renvoie aussi les emails et les réseaux trouvés sur la page ;
   - l'entreprise vend sur Instagram ou Facebook sans boutique en ligne → offre « Boutique en ligne » ;
