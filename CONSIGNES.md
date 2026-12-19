@@ -52,7 +52,10 @@ Base Airtable : `appDvshMKDf99b8Tp`
     4. « <métier> <rue de l'adresse> <ville> », pour trouver une enseigne différente ;
     5. le nom sans forme juridique (SARL, SAS, EURL...), sans accents, collé en un mot, avec « et » à la place de « & » ;
     6. le numéro de téléphone, dès que tu l'as trouvé quelque part.
-  - Ouvre les fiches trouvées (Google, Pages Jaunes, Facebook « À propos », bio Instagram, annuaires du métier) : le lien du site y figure souvent.
+  - Lance chaque WebSearch en mode `extended` : le mode standard trouve mal les petites entreprises françaises.
+  - Ouvre toujours, avec WebFetch, ces annuaires, même si WebSearch ne les a pas proposés : Pages Jaunes (recherche par nom, puis par dirigeant), Bottin, 118712. Le lien du site et l'email y figurent souvent.
+  - Teste les domaines évidents avec `site_check.py` : <nom>.fr, <nom>.com, <nom>06.fr, <nom>-<ville>.fr (nom sans accents ni forme juridique, collé puis avec tirets).
+  - Facebook et Instagram ne s'ouvrent pas sans connexion. Si une page existe et que tu n'as pas pu la lire, écris dans Notes « Facebook non lu : vérifier le lien du site avant envoi ». Ne présente jamais ce cas comme « aucun site ».
   - Même entreprise sous un autre nom : si l'adresse, le téléphone ou le dirigeant concordent, c'est elle. Son site compte.
   - Un doute sur un site trouvé (peut-être eux, peut-être pas) : pas d'offre « Site vitrine ». Vérifie, sinon écarte la fiche.
   - Note dans « Notes » les requêtes faites, sur une ligne, pour que Jean-Baptiste voie ce qui a été vérifié.
