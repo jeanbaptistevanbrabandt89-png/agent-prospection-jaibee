@@ -107,8 +107,18 @@ Base Airtable : `appDvshMKDf99b8Tp`
       Jaibee Creation Labs
       https://jaibeecreationlabs.fr
       07 61 98 19 89
+
+      Instagram : https://www.instagram.com/jaibeecreationlabs
+      LinkedIn : https://www.linkedin.com/in/jean-baptiste-van-brabandt-a40811233
+      Facebook : https://www.facebook.com/share/1Jbv8jepMc/
       ```
-  - DM : 2 à 4 phrases, sans lien dans le premier message. Utilise le skill `envoi-dm` (`.claude/skills/envoi-dm/`).
+  - DM : 2 à 4 phrases, sans lien dans le texte. Utilise le skill `envoi-dm` (`.claude/skills/envoi-dm/`).
+    - Après la question, une ligne vide, puis ces trois liens, à l'identique, sur tous les DM (premier message, relance, réponse). Aucun autre lien :
+      ```
+      Instagram : https://www.instagram.com/jaibeecreationlabs
+      LinkedIn : https://www.linkedin.com/in/jean-baptiste-van-brabandt-a40811233
+      Facebook : https://www.facebook.com/share/1Jbv8jepMc/
+      ```
   - SMS : seulement si un numéro de **portable** (06, 07, +33 6, +33 7) a été trouvé publiquement (site, fiche Google, Pages Jaunes, page Facebook). Jamais un fixe, jamais deviné.
     - Mets le numéro dans « Téléphone » et le texte dans « Brouillon SMS ». Le champ « Lien envoi SMS » se remplit tout seul.
     - 2 à 3 phrases, 300 caractères au plus sans compter le bas de page. Pas d'autre lien que celui du bas de page.
